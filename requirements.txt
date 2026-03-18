@@ -1,0 +1,7 @@
+# Core (always needed)
+requests>=2.31.0
+colorama>=0.4.6
+
+# Uncomment the backend(s) you want to use:
+# anthropic>=0.25.0
+# openai>=1.30.0
